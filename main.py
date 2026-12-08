@@ -7,7 +7,7 @@ No network, no secrets, no arguments.
 
 import os
 
-JOKE = "I asked for a deadline extension and my manager gave me one: the same Friday, but now in bold."
+JOKE = "My manager approved my deadline extension. Same Friday. Now it's in bold."
 
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 
